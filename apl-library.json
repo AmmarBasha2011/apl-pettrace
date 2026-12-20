@@ -1,0 +1,20 @@
+{
+  "name": "pettrace",
+  "package": "pettrace-ml",
+  "version": "1.0.0",
+  "title": "مكتبة pettrace للغة APL",
+  "description": "مكتبة pettrace للغة APL. كلمات عربية للغة APL تلف حزمة pettrace.",
+  "entry": "pettrace_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pettrace-ml"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pettrace"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pettrace"
+}
