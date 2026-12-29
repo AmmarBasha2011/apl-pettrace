@@ -1,3 +1,5 @@
+Last updated: 2026-12-20
+
 # مكتبة pettrace للغة APL
 
 مكتبة pettrace للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pettrace`.
